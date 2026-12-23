@@ -1,20 +1,20 @@
 # RELENTLESS MAYHEM!!!
 
-**Community Edition · v139**
+**Community Edition · v140**
 
 A browser-based vertical shoot ’em up by **APT · Andreas Peter Toth**, developed in collaboration with ChatGPT and Codex.
 
 ## Play
 
-[Play online](https://mrandreastoth.github.io/relentless-mayhem/) or open [game.html](game.html) locally in a modern browser.
+[Play online](https://mrandreastoth.github.io/relentless-mayhem/) or open [index.html](index.html) locally in a modern browser. It loads `game.html` inside the same Pages-style wrapper.
 
-Click **Launch RELENTLESS MAYHEM!!!** to enable the game and its audio. The toolbar's information button opens the full controls, gameplay, debug guide, credits and licensing information.
+Click **Launch RELENTLESS MAYHEM!!!** to enable the game and its audio. The toolbar's information button opens the full controls, gameplay, debug guide, credits and licensing information. The launch screen offers **Effects quality** with High, Medium and Low settings. High preserves the v139 presentation; Medium and Low reduce animation and explosion effects for mobile performance. This is an initial optimisation: Low still needs further tuning for phones during scenes with many simultaneous explosions.
 
 - `index.html` is the lightweight GitHub Pages entry point. Keep it alongside `game.html` when copying the website.
 - `game.html` contains the full-resolution, self-contained game.
 - `compact.html`: smaller, self-contained preview build of the same version; original artwork is preserved in the full-resolution build.
 
-No server or build step is required to play either HTML version. For development, modify the full-resolution source in `game.html`; keep the two builds in sync.
+No server or build step is required to play either HTML version directly. For phone testing on the same Wi-Fi network, the included `serve-lan.sh` support script starts a local server bound to the network interfaces and prints the address to open on the phone. Run `./serve-lan.sh` from the project folder (Python 3 is required), keep its terminal open while testing, and stop it with Ctrl+C. A firewall may need to allow the connection. For development, modify `game.html` and keep `compact.html` functionally consistent.
 
 ## Licensing
 

@@ -1,5 +1,34 @@
 # Changelog
 
+## v140 — 22 December 2026
+
+RELENTLESS MAYHEM!!! Community Edition
+
+### Effects quality and mobile performance
+
+- Added High, Medium and Low Effects quality settings on the launch screen. High preserves the v139 presentation. Medium groups title movement and reduces shake and explosion particles. Low removes shake, further reduces explosion particles and disables travelling shimmers across the toolbar and title Play button.
+- The information panel reports Effects quality first, followed by the current fire mode, master sound state and music volume. It shows Hold mode only while the debug hold is active.
+- The quality control is an initial mobile optimisation. Low still needs further tuning for phones during scenes with many simultaneous explosions.
+
+### Controls and feedback
+
+- Made the information panel's keyboard controls tappable, including press-and-hold movement and fire. Space starts a run from the title screen and resumes from the ordinary pause screen. G, H and K remain available from the panel.
+- Added visible button hints on hover and keyboard focus, with long-press hints on touch. Hints cover the toolbar, debug controls and action buttons, and remain available after reboot.
+- Applied consistent hover feedback to coloured toolbar buttons, changed the music volume indicator to muted teal, adjusted the Play glyph alignment and centred the debug pause icon.
+
+### Title, pause and game flow
+
+- Enabled the title-screen nuke button to replay the logo explosion without using a nuke charge. N now triggers the same title explosion; X remains the gameplay nuke shortcut.
+- Kept the browser scroll position steady during title explosion replays.
+- Made H independently toggleable during ordinary pause and game-over screens. Play dismisses the ordinary pause overlay while preserving H's held state; Restart and Stop carry the selected H state forward.
+- H-held game and demo entries play their complete intro before pausing. The demo timer respects H, the demo prompt says “TITLE SCREEN”, and its Stop button sits beneath the text.
+- Self-destruct preserves H and completes the full death sequence. The pause and game-over Stop buttons share the same background as their companion actions.
+
+### Local phone testing
+
+- Added `serve-lan.sh` to serve the game over the local network for desktop and phone testing without publishing to Pages.
+
+
 ## v139 — 22 December 2026
 
 RELENTLESS MAYHEM!!! Community Edition

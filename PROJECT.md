@@ -4,7 +4,7 @@
 
 RELENTLESS MAYHEM!!! is an original browser-based vertical scrolling shoot 'em up under the RELENTLESS brand, with the energy and spirit of classic Amiga arcade shooters (not a recreation of a particular title). The creator directs the design; the game should feel dramatic, fast and responsive, with an epic presentation, distinctive artwork, energetic chiptune-style gameplay music and satisfying sound effects. Mobile playability matters, alongside keyboard and mouse controls.
 
-Community Edition baseline at handover: **v139, 22 December 2026**. The official title is uppercase with three exclamation marks. Credits: APT · Andreas Peter Toth (Creator · Game design & direction), ChatGPT (AI collaborator · Development & creative production) and Codex (AI collaborator · Software engineering & testing). The copyright notice reads “Copyright © 2026 Andreas Toth”. Preserve the current title artwork and typography.
+Community Edition baseline at handover: **v140, 22 December 2026**. The official title is uppercase with three exclamation marks. Credits: APT · Andreas Peter Toth (Creator · Game design & direction), ChatGPT (AI collaborator · Development & creative production) and Codex (AI collaborator · Software engineering & testing). The copyright notice reads “Copyright © 2026 Andreas Toth”. Preserve the current title artwork and typography.
 
 APT is Andreas Toth’s creative brand and intended future company name. RELENTLESS is the game franchise brand. Keep the combined creator credit on the title screen and in the information panel. Use Andreas Toth when naming the creator separately, including in social previews.
 
@@ -18,11 +18,13 @@ APT is Andreas Toth’s creative brand and intended future company name. RELENTL
 - `.nojekyll`: intentional empty marker for static Pages publishing.
 - `README.md`: public introduction, playing and licensing information. `CHANGELOG.md`: detailed recent v139 development notes. `ASSETS.md`: separate rights notice. `LICENSE`: standard GPLv3 text.
 
+Use `./serve-lan.sh` to serve the project over the local network for desktop and phone testing. The script uses Python 3 and binds to all network interfaces. Keep it running only while testing and stop it with Ctrl+C.
+
 The existing code is the definitive reference for exact mechanics and numerical values. Prefer inspecting it before changing a behaviour. The following is durable design intent and a regression checklist, not a claim that every historical request is currently flawless.
 
 ## Title and intro
 
-- The **Launch RELENTLESS MAYHEM!!!** button unlocks audio and starts the complete title presentation. Separate logo elements (RELENTLESS, MAYHEM, and the three exclamation marks) enter in sequence, with impact flash, mechanical shake, glow and motion; animate the Play/launch control coherently with the title. Preserve the effects and established timing.
+- The launch screen includes an **Effects quality** control, defaulting to High. High must preserve the current presentation exactly. Medium groups title movement, reduces screen shake and explosion particles. Low removes screen shake and further reduces explosion particles. Gameplay rules remain identical. The **Launch RELENTLESS MAYHEM!!!** button unlocks audio and starts the complete title presentation. Separate logo elements (RELENTLESS, MAYHEM, and the three exclamation marks) enter in sequence, with impact flash, mechanical shake, glow and motion; animate the Play/launch control coherently with the title. Preserve the effects and established timing.
 - The rocket/ship, logo and launch control should remain aligned and centred as intended. Maintain the title scene, animated ship/exhaust, sky lighting and subtle dynamic effects. Hover/press interactions are intentional, not generic browser styling.
 - The title animation and toolbar must share the intro timeline. Debug scrubbing should affect all intro-animated objects, including the toolbar. No animated objects should vanish behind or be clipped at the border between the original artwork and the additional background region; the debug bar must not be obscured by moving UI.
 - Preserve the original background art. The new upper sky is genuine additional artwork, not a mirror; apply the gradient only to that extension. The shared boot/background colour is sampled from the original upper edge (v139 notes: #021818). Do not alter the original image simply to fill a new area.
